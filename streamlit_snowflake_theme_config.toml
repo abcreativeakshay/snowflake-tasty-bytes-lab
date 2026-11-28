@@ -1,0 +1,13 @@
+# Snowflake theme for Streamlit — pairs with tasty_bytes_hamburg_dashboard.py
+# Place this file at .streamlit/config.toml next to the app (or merge the
+# [theme] block into your existing config).
+
+[theme]
+primaryColor = "#29B5E8"
+backgroundColor = "#F7FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0C1B33"
+font = "sans serif"
+
+[server]
+headless = true
