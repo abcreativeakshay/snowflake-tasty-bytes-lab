@@ -26,6 +26,8 @@ Cortex Agent, a Streamlit in Snowflake dashboard, and a passed autograder.
   Streamlit in Snowflake in `TASTY_BYTES.ANALYTICS`, Snowflake-themed
   (#29B5E8 / #0C1B33). Live KPIs on 2019–2026 data: total sales
   $1,023,137,433 over 2,887 days, avg daily sales $354,395, avg temp 10.6 °C.
+  **Open it (requires sign-in to the Snowflake account):**
+  https://app.snowflake.com/ap-northeast-1.aws/zp94754/#/streamlit-apps/TASTY_BYTES.ANALYTICS.HE_L6QOWNCD3MY3Q
 - **Autograder** — Northstar "Build an AI-Ready Data Foundation with
   Snowflake" lab graded complete: all 6 checks passed (BWDC01–BWDC06),
   STEPS_SUBMITTED = 6. Note: the grader needs the DORA setup first
