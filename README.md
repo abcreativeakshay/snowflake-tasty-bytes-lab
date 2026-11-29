@@ -1,4 +1,4 @@
-# Snowflake Tasty Bytes — Hamburg Lab
+# Snowflake Tasty Bytes Lab — End-to-End Data Pipeline, Cortex Agent & Streamlit Dashboard (Northstar lab, graded 6/6)
 
 End-to-end Snowflake lab built at the Snowflake Expedition Meetup, Pune
 (28 Nov 2026): data ingestion, transformation and delivery for the Tasty Bytes
@@ -38,6 +38,7 @@ Cortex Agent, a Streamlit in Snowflake dashboard, and a passed autograder.
 
 | File | What it is |
 |---|---|
+| `data-eng-coco.ipynb` | The CoCo lab notebook as run in Snowsight (34 cells: setup, ingestion, UDFs, dynamic tables, semantic view, agent). |
 | `tasty_bytes_hamburg_dashboard_sis.py` | The dashboard as deployed in Snowflake (Snowpark session, no secrets). This is the live one. |
 | `tasty_bytes_hamburg_dashboard.py` | Local Streamlit version — Snowflake connection via secrets, demo-data fallback. |
 | `streamlit_snowflake_theme_config.toml` | Snowflake theme for the local version (`.streamlit/config.toml`). |
